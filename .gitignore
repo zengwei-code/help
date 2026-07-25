@@ -1,0 +1,25 @@
+.tmp/
+
+# 原始医疗资料和本地整理文件含隐私信息，公开仓库默认不要上传。
+病情情况拍照图片/
+病人图/
+*.docx
+*.xlsx
+*.pdf
+*.txt
+*.md
+*.jpg
+*.png
+
+# 公开网页工程和已整理素材例外。
+!README.md
+!index.html
+!styles.css
+!script.js
+!assets/
+!assets/**
+!assets/docs/*.pdf
+!assets/images/*.jpg
+!assets/images/*.png
+!assets/images/evidence/*.jpg
+!assets/images/evidence/*.png
